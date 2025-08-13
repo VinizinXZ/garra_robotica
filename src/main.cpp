@@ -29,6 +29,8 @@ void loop()
   digitalWrite(motor1, LOW);
   delayMicroseconds(5000);
 
+//awsdfdsfsdfadf
+
   digitalWrite(motor2, HIGH);
   delayMicroseconds(map(analogRead(pino_pot2), 0, 1023, 580, 2300));
   digitalWrite(motor2, LOW);
